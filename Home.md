@@ -5,6 +5,8 @@ Settings > Pages
 - Branch : main（や master など）に変更し、フォルダ root にし Save
 - 何かファイルを編集すると公開
 
+gzip 圧縮: 自動で行われている 
+
 ### FAQ
 
 Gemini系
