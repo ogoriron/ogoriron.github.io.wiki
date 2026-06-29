@@ -32,6 +32,20 @@ Markdownの表にして。
   - 男女であれば: 男が先、女が末尾。中間に「割り勘」「交互」「ある方が」
 ~~~
 
+~~~
+// すべてのグラフのインスタンスを破棄
+if (typeof Chart !== 'undefined')
+  Object.keys(Chart.instances).forEach(id => Chart.instances[id].destroy());
+
+// 元のHTMLテーブルをすべて再表示
+document.querySelectorAll(".chart-MF, .chart-cost, .chart-vstacked").forEach(div => {
+  div.style.display = '';
+  const next = div.nextElementSibling;
+  if (next && next.querySelector('canvas'))
+    next.remove();
+});
+~~~
+
 ### jekyll
 
 - [Posts - jelyll](https://jekyllrb-ja.github.io/docs/posts/)
