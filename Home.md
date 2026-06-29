@@ -33,6 +33,10 @@ Markdownの表にして。
 ~~~
 
 ~~~
+{{ "now"|date:"%Y"|minus: 2016 | plus: 35 }}
+~~~
+
+~~~
 // すべてのグラフのインスタンスを破棄
 if (typeof Chart !== 'undefined')
   Object.keys(Chart.instances).forEach(id => Chart.instances[id].destroy());
