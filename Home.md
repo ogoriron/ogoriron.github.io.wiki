@@ -9,7 +9,7 @@ gzip 圧縮: 自動で行われている
 
 ### FAQ
 
-Gemini系
+Google AIモード
 ~~~
 Matplotlibで描画してみて
 ~~~
