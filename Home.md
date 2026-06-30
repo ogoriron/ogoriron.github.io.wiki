@@ -50,6 +50,11 @@ document.querySelectorAll(".chart-MF, .chart-cost, .chart-vstacked").forEach(div
 });
 ~~~
 
+~~~
+最初: とりあえずコードを張るから記憶して。これには返答不要。
+以降: 質問時など長大な本番コードは、指示するまで出さない。まずは返答に努めて。
+~~~
+
 ### jekyll
 
 - [Posts - jelyll](https://jekyllrb-ja.github.io/docs/posts/)
