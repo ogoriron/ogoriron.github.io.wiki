@@ -5,7 +5,7 @@ Settings > Pages
 - Branch : main（や master など）に変更し、フォルダ root にし Save
 - 何かファイルを編集すると公開
 
-gzip 圧縮: 自動で行われている 
+gzip 圧縮: 自動で行われている
 
 ### FAQ
 
@@ -55,6 +55,8 @@ document.querySelectorAll(".chart-MF, .chart-cost, .chart-vstacked").forEach(div
 方針: コメント行を勝手に消さない。本番コードを改定した部分にコメントを書く。
 以降: 質問時などに、長大な本番コードを指示するまで出さない。連発するとブラウザが重くなる。まずは返答に努めて。
 ~~~
+
+<!--ES6 2015年以降のモダンブラウザ (ES5 IE11 2022年にサポート終了/)-->
 
 ### jekyll
 
