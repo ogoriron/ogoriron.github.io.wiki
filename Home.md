@@ -71,3 +71,21 @@ Markdownの表を読み込んでチャートにしてくれるが、Javascript�
 #### Mermaid.js
 
 簡単ではあるが、Chart.jsより綺麗ではない
+
+## Object for Excel
+
+PowerShell
+```
+Write-Host "=== Object for Excel ==="
+$targets = @(
+    @("Excel", "Excel.Application"), # Need Excel
+    @("ADO (Connection)", "ADODB.Connection"), # Windows 2000 later
+    @("MSXML (XML解析)", "MSXML2.DOMDocument.6.0") # Windows 7 later
+)
+foreach ($item in $targets) {
+    $name, $progId = $item[0], $item[1]
+    
+    if ([Type]::GetTypeFromProgID($progId)) { Write-Host "[ Installed ] $name" }
+    else { Write-Host "[ Not Found ] $name" }
+}
+```
