@@ -58,7 +58,7 @@ document.querySelectorAll(".chart-MF, .chart-cost, .chart-vstacked").forEach(div
 
 ~~~
 GitHub Pagesで使えるジキル用のプラグインを列挙して。ホワイトリストのものを先に。次にホワイトリストでない有用なもの。
-列挙用の番号: プラグイン名: 説明。
+列挙用の番号: プラグイン名（太字）: 説明。
 ~~~
 
 <!--ES6 2015年以降のモダンブラウザ (ES5 IE11 2022年にサポート終了/)-->
