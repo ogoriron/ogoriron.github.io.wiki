@@ -58,6 +58,7 @@ document.querySelectorAll(".chart-MF, .chart-cost, .chart-vstacked").forEach(div
 
 ~~~
 GitHub Pagesで使えるジキル用のプラグインを列挙して。ホワイトリストのものを先に。次にホワイトリストでない有用なもの。
+- minimaなのでフィード系の紹介は不要
 列挙用の番号: プラグイン名（太字）: 説明。
 ~~~
 
@@ -71,10 +72,39 @@ GitHub Pagesで使えるジキル用のプラグインを列挙して。ホワ�
 
 ~~~
 plugins:
+  - jekyll-seo-tag
+~~~
+
+共通するファイルで宣言が必要。
+
+~~~
+{% seo %}
+~~~
+
+
+~~~
+plugins:
   - jekyll-sitemap
 ~~~
 
 sitemap.xml を作り robots.txt もある。
+
+#### テーマ
+
+- minima: https://github.com/jekyll/minima/releases
+    2023-02-20: [401a0a9](https://github.com/jekyll/minima/commit/401a0a9fd77f99937cfba582abac8f9a75cc420e) : default.html から base.html に改名
+  - 2020-09-06: version 2.5.2
+    - 02-17 : [8b8177e](https://github.com/jekyll/minima/commit/8b8177e5c8fe52d756f533ad23c1bf4db98e905c): favicons.html から custom-head.html に改名
+    - 01-16 : [88ef462](https://github.com/jekyll/minima/commits/88ef462a3725500e6e5bdb27abb258c8c8b1670f/_includes/favicons.html): favicons.html 追加
+  - 2019-08-16: version 2.5.1
+
+defalut.html (2023: base.hmtl)
+  - head.html
+  - &lt;body>
+    - header.html : [2.51](https://github.com/jekyll/minima/blob/70aaede1c076e1ce847083a54585031e103f9dc7/_includes/head.html) - [現行](https://github.com/jekyll/minima/blob/master/_includes/head.html)
+    - content
+    - footer.html
+    - (2025) sub-footer.html
 
 ### グラフ描画
 
