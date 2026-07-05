@@ -56,11 +56,25 @@ document.querySelectorAll(".chart-MF, .chart-cost, .chart-vstacked").forEach(div
 以降: 質問時などに、長大な本番コードを指示するまで出さない。連発するとブラウザが重くなる。まずは返答に努めて。
 ~~~
 
+~~~
+GitHub Pagesで使えるジキル用のプラグインを列挙して。ホワイトリストのものを先に。次にホワイトリストでない有用なもの。
+列挙用の番号: プラグイン名: 説明。
+~~~
+
 <!--ES6 2015年以降のモダンブラウザ (ES5 IE11 2022年にサポート終了/)-->
 
 ### jekyll
 
 - [Posts - jelyll](https://jekyllrb-ja.github.io/docs/posts/)
+
+#### プラグイン
+
+~~~
+plugins:
+  - jekyll-sitemap
+~~~
+
+sitemap.xml を作り robots.txt もある。
 
 ### グラフ描画
 
